@@ -13,7 +13,7 @@ Live Demo: https://wasi-quiz-app.vercel.app/
 
 ## How to Run
 
-- Open `index.html` in a browser, or
+- Open `index.html` in a browser, or    
 - Run `node server.js` and open http://localhost:3000
 
 ## Future Improvements

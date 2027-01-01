@@ -4,7 +4,7 @@ A modern and responsive quiz application designed to provide an engaging user ex
 Live Demo: https://wasi-quiz-app.vercel.app/
       
 ## New Features      
-
+     
 - Interactive quiz interface     
 - Multiple-choice questions
 - Instant score calculation   

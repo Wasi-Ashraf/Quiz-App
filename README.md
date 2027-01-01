@@ -8,7 +8,7 @@ Live Demo: https://wasi-quiz-app.vercel.app/
 - Interactive quiz interface     
 - Multiple-choice questions
 - Instant score calculation   
-- User-friendly design
+- User-friendly design         
 - Responsive layout for different devices
 
 ## How to Run
